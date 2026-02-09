@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Chocolate Day ❤️</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Script -->
+  <script defer src="script.js"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-pink-100 via-rose-200 to-red-200 overflow-hidden">
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_4cbe6f9c44.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Main Card -->
+  <div class="bg-white max-w-md w-full mx-4 p-8 rounded-3xl shadow-2xl text-center relative">
+
+    <!-- Chocolate Emoji -->
+    <div class="text-6xl mb-4">🍫</div>
+
+    <!-- Title -->
+    <h1 class="text-3xl font-bold text-rose-600 mb-2">
+      Happy Chocolate Day
+    </h1>
+
+    <!-- Partner Name -->
+    <p class="text-lg text-gray-700 mb-4">
+      My Sweet <span class="font-semibold text-rose-500">[Partner’s Name]</span>
+    </p>
+
+    <!-- Intro Text -->
+    <p class="text-gray-600 mb-6">
+      I made something from my heart…  
+      please open it when you’re ready ❤️
+    </p>
+
+    <!-- Button -->
+    <button id="openBtn"
+      onclick="openEnvelope()"
+      class="bg-rose-500 hover:bg-rose-600 text-white px-6 py-3 rounded-full font-semibold transition shadow-lg">
+      Open My Heart 💌
+    </button>
+
+    <!-- Envelope -->
+    <div id="envelope" class="hidden mt-10 relative w-56 h-36 mx-auto">
+
+      <!-- Envelope Body -->
+      <div class="absolute inset-0 bg-rose-300 rounded-xl"></div>
+
+      <!-- Envelope Flap -->
+      <div id="flap"
+        class="absolute top-0 left-0 w-full h-1/2 bg-rose-400 origin-top transition-transform duration-700 rounded-t-xl">
+      </div>
+
+      <!-- Letter -->
+      <div id="letter"
+        class="absolute bottom-0 left-3 right-3 bg-white rounded-lg p-4 text-left shadow-lg
+               transform translate-y-14 opacity-0 transition-all duration-700">
+
+        <h2 class="text-lg font-semibold text-rose-600 mb-2 text-center">
+          I’m Sorry ❤️
+        </h2>
+
+        <p class="text-gray-700 text-sm leading-relaxed">
+          My love,  
+          <br><br>
+          I know I may have hurt you, and for that, I am truly sorry.
+          Please believe me when I say it was never my intention.
+          You mean more to me than words can ever explain.
+          <br><br>
+          On this Chocolate Day, I just want to remind you that my heart
+          is always yours — imperfect, learning, but full of love.
+          <br><br>
+          Thank you for being patient with me.  
+          I promise to do better… for us. 🍫❤️
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
